@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.box {
+    background-color: black;
+    height: 50px;
+    width: 1260px;
+    border: 10px solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h4 {
+    color: white;
+    padding: 20px;
+    font-size: large;
+}
+
+.box li {
+    display: inline;
+    color: white;
+    margin-left: 20px;
+}
+
+.btn {
+    background-color: blue;
+    color: white;
+    border: 10px solid;
+    border-color: black;
+}
+
+.btn :active {
+    background-color: brown;
+}
+
+.box1 {
+    background-color: aliceblue;
+    height: 300px;
+    width: 1220px;
+    padding: 30px;
+    padding-top: 50px;
+}
+
+.one {
+    color: blue;
+    padding: 5px;
+}
+
+.two {
+    font-weight: 900;
+    text-transform: capitalize;
+    font-family: sans-serif;
+    padding: 5px;
+}
+
+.three {
+    text-transform: capitalize;
+    font-family: sans-serif;
+    color: blue;
+    padding: 10px;
+}
+
+.four {
+    text-transform: capitalize;
+    padding: 10px;
+}
+
+.btn2 {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    display: inline;
+    margin: 10px;
+}
+
+.btn3 {
+    background-color: transparent;
+    color: black;
+    padding: 10px;
+    display: inline;
+}
+
+.image1 {
+    display: inline;
+    height: 300px;
+    width: 550px;
+    margin-right: -100px;
+    margin-left: 650px;
+    margin-top: -250px;
+}
+
+.five {
+    text-align: center;
+    color: blue;
+    text-decoration: underline;
+    font-weight: 900;
+    text-transform: capitalize;
+}
+
+.six {
+    text-align: center;
+    font-family: sans-serif;
+    text-transform: capitalize;
+}
+
+.box2 {
+    margin-left: 40px;
+    height: 150px;
+    width: 200px;
+    margin: 100px;
+    background-color: aliceblue;
+    border-style: solid;
+}
+
+.seven {
+    padding-top: 40px;
+    text-transform: capitalize;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.eight {
+    padding-top: 20px;
+    text-transform: capitalize;
+    text-align: center;
+}
+
+.box3 {
+    background-color: aliceblue;
+    height: 150px;
+    width: 200px;
+    border-style: solid;
+    margin: 400px;
+    margin-top: -255px;
+}
+
+.nine {
+    text-align: center;
+    padding-top: 40px;
+    font-weight: bolder;
+    text-transform: capitalize;
+}
+
+.ten {
+    text-align: center;
+    padding-top: 40px;
+}
+
+.box4 {
+    height: 150px;
+    width: 200px;
+    border-style: solid;
+    margin: 700px;
+    margin-top: -555px;
+}
+
+.eleven {
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: bolder;
+    padding-top: 40px;
+}
+
+.b12 {
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: normal;
+    padding: 20px;
+}
+
+.box5 {
+    height: 150px;
+    width: 200px;
+    border-style: solid;
+    margin: 1000px;
+    margin-top: -855px;
+}
+
+.b13 {
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: bolder;
+    padding: 35px;
+}
+
+.b14 {
+    text-align: center;
+    text-transform: capitalize;
+
+}
+.box6{
+    margin-top: -900px;
+    display: flex;
+
+}
+.b15{
+    height: 300px;
+    width: 400px;
+    border-style: solid;
+    display: inline;
+}
